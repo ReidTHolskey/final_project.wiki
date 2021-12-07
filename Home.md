@@ -46,5 +46,5 @@ GAME_OVER: In this state it's just covering the entire screen in white to show t
 
 To conclude, this document covered what our final project is about and how it was accomplished. If you are interested in continuing our project or doing it yourself, feel free to take the code.
 
-Citations: Obed is not funny.
+Citations: VGA found online (Don't remember where we got it from we were testing a bunch of them and one of them finally worked.)
 
