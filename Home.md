@@ -34,13 +34,17 @@ The ball uses methods similar to the ones used by the paddle, except it's moving
 
 INIT_BALL: This is where we initialized the position of the ball, we wanted to start the ball each time at x(8'd40) and y(8'd40) so each time reset is pressed, the ball goes back to that position. We have a memory bug where whenever you reset the game, whatever direction the ball was heading when you pressed reset, is the direction it will go when the game starts over.
 
-ERASE_BALL:
+ERASE_BALL: Erase ball does exactly what the ERASE_PADDLE state does, it removes the path of the ball so it does not draw a line and instead looks like the ball is moving on the screen.
 
-UPDATE_BALL:
+UPDATE_BALL: If ball is in the negative x direction then the ball will be moving right and vise versa for moving in the positive x direction. If the ball is moving in the positive y direction then the ball will be moving up and vise verse for the negative y direction. If the ball hits the walls (x = 160, y = 0, y = -136) then the ball will deflect off the wall. If the ball hits the paddle (x direction dependent) then the ball will deflect. If the ball gets to x = 0 then the game is over.
 
-DRAW_BALL:
+DRAW_BALL: This state sets the color of the ball to red (3'b100 in RGB) as well, this state sets the x and y values equal to the ball's x and y direction.
+
+After the ball, paddle, and bricks, all that is left is the game over state, which we creatively named "GAME_OVER"
+
+GAME_OVER: In this state it's just covering the entire screen in white to show that you have lost and need to press the reset key to start over.
 
 To conclude, this document covered what our final project is about and how it was accomplished. If you are interested in continuing our project or doing it yourself, feel free to take the code.
 
-Citations:
+Citations: Obed is not funny.
 
