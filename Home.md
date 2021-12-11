@@ -1,6 +1,7 @@
 Welcome to the WiKi!
 
 Game Description:
+
 For our project, we decided to clone the classic game Brick Breaker on an FPGA board. To play the game, a user must use the keys labeled KEY[1] and KEY[2] on the board to move the paddle up and down the screen and hit the ball. After making contact with the paddle, the ball is sent back to the bricks. The goal of the game is to get all of the bricks removed from the screen. If the ball goes behind the paddle and hits the wall, the user is met with a red screen, meaning the game is over and they have lost. The user can easily restart the game by pressing KEY[0] on the FPGA board.
 
 
