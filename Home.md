@@ -9,6 +9,7 @@ To design this game, we had to first locate a working VGA (Video Graphics Array)
 
 
 **Description of FSM:**
+
 [BRICKS]
 
 INIT_BRICK: This is where we initialized the values for the brick. We set the value for the x and y coordinates in correlation to the screen. For example, brick 1's x is at 8'd150, and its y is at 8'd10. This corresponds to where the brick is initialized on the screen. We are also able to set the color of the brick by using simple RGB numbers, so we made the bricks red (RGB code: 3'b100).
