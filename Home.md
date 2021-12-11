@@ -1,16 +1,14 @@
 Welcome to the WiKi!
 
-Game Description:
-
+**Game Description:** 
 For our project, we decided to clone the classic game Brick Breaker on an FPGA board. To play the game, a user must use the keys labeled KEY[1] and KEY[2] on the board to move the paddle up and down the screen and hit the ball. After making contact with the paddle, the ball is sent back to the bricks. The goal of the game is to get all of the bricks removed from the screen. If the ball goes behind the paddle and hits the wall, the user is met with a red screen, meaning the game is over and they have lost. The user can easily restart the game by pressing KEY[0] on the FPGA board.
 
 
-Background Information:
+**Background Information:**
 To design this game, we had to first locate a working VGA (Video Graphics Array) controller. After successfully implementing a VGA module, it was time to get things to display on the screen. We used a finite state machine to flow through the different states of our project. To display the bricks on the screen, our first mission was to make one brick appear and behave properly. After we got one brick working, we were able to repeat the design and create a total of eight bricks, all of which were at different positions on the screen. After the bricks were placed into their correct positions, we focused on the movement and contact of the ball. We had to create variables that dealt with the movement of the ball in all directions. We also had to make sure that when the ball made contact with a specific spot of the brick, it would not only bounce back in the direction that it impacted the brick from, but it would also update the screen and get rid of the brick by making it the same color as the background. After figuring out the contact of the ball on the brick, we created a new brick that acted as a paddle and implemented the same contact mechanism. This time, after making contact with the paddle, the paddle remained visible, and the ball simply deflected off of it. After successfully figuring out contact with the paddle, we were then able to create some code that updated the location of the paddle when a key is pressed.
 
 
-Description of FSM:
-
+**Description of FSM:**
 [BRICKS]
 
 INIT_BRICK: This is where we initialized the values for the brick. We set the value for the x and y coordinates in correlation to the screen. For example, brick 1's x is at 8'd150, and its y is at 8'd10. This corresponds to where the brick is initialized on the screen. We are also able to set the color of the brick by using simple RGB numbers, so we made the bricks red (RGB code: 3'b100).
@@ -54,13 +52,13 @@ GAME_WON: In this state, if all the bricks are gone (all black), the screen turn
 GAME_OVER: In this state, the program just turns the entire screen red to indicate that you have lost and need to press the reset key to start over.
 
 
-Conclusion:
+**Conclusion:**
 In conclusion, we used Verilog to create Brick Breaker on an FPGA, and this document covers in great detail how we went about creating each element of our project.
 
 
-Project demo:
+**Project demo:**
 https://www.youtube.com/watch?v=7BFWW1VdJg0
 
 
-Citations: 
+**Citations:** 
 We were unable to implement the VGA module given to us, so we set out to find one we could implement properly. This led us to the following VGA Verilog codes by user “Navash914”: https://github.com/Navash914/Verilog-HDL/tree/master/Lab7. We were able to combine the Verilog codes together into a working VGA module which we shared with the rest of the class.
