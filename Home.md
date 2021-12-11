@@ -45,6 +45,8 @@ After the ball, paddle, and bricks, all that is left is the game over state, whi
 
 GAME_OVER: In this state, the program just turns the entire screen white to show that you have lost and need to press the reset key to start over.
 
+GAME_WON: In this state, if all the blocks are gone, instead of red for loss, the screen turns green to indicate that you have won the game.
+
 To conclude, this document covered what our final project is about and how we went about creating it. If you are interested in continuing our project or creating one yourself, feel free to reference our code.
 
 Citations: VGA found online (Don't remember where we got it from we were testing a bunch of them and one of them finally worked.)
